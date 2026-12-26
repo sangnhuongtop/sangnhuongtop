@@ -1,16 +1,28 @@
-## Hi there 👋
+[![Sang Nhượng Top — Sàn sang nhượng & cho thuê mặt bằng kinh doanh toàn quốc](anh-bia-entity-sangnhuongtop-1920x720.png)](https://sangnhuong.top)
 
-<!--
-**sangnhuongtop/sangnhuongtop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://sangnhuong.top"><img src="logo-vuong-entity-sangnhuongtop.png" alt="Logo Sang Nhượng Top" width="160"></a>
+</p>
 
-Here are some ideas to get you started:
+# Sang Nhượng Top
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Sàn sang nhượng & cho thuê mặt bằng kinh doanh toàn quốc** — kết nối người cần sang nhượng, cho thuê mặt bằng với người đang tìm mặt bằng kinh doanh.
+
+## Liên hệ (NAP)
+
+- **Địa chỉ:** 263/7 Liên Tỉnh 5, Bình Đông, TP.HCM
+- **Điện thoại / Zalo:** [0915818119](tel:+84915818119)
+- **Website:** [sangnhuong.top](https://sangnhuong.top)
+
+## Truy cập nhanh
+
+| Mục | Liên kết |
+| --- | --- |
+| 🏠 Trang chủ | [sangnhuong.top](https://sangnhuong.top) |
+| 📊 Dữ liệu thị trường | [sangnhuong.top/du-lieu-thi-truong](https://sangnhuong.top/du-lieu-thi-truong) |
+| 💰 Bảng giá | [sangnhuong.top/bang-gia](https://sangnhuong.top/bang-gia) |
+| 📞 Gọi ngay | [0915818119](tel:+84915818119) |
+
+---
+
+<p align="center"><a href="https://sangnhuong.top"><strong>👉 Xem mặt bằng đang sang nhượng & cho thuê tại sangnhuong.top</strong></a></p>
