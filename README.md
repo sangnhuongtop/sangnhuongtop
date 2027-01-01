@@ -37,3 +37,4 @@
 
 - [Sang nhượng quán ăn](https://sangnhuong.top/sang-nhuong/quan-an)
 - [Sang nhượng spa](https://sangnhuong.top/sang-nhuong/spa)
+-  [Sang nhượng mặt bằng](https://sangnhuong.top/sang-nhuong)
