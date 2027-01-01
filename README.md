@@ -28,7 +28,8 @@
 <p align="center"><a href="https://sangnhuong.top"><strong>👉 Xem mặt bằng đang sang nhượng & cho thuê tại sangnhuong.top</strong></a></p>
 
 
+
 - [Sang nhượng quán cafe](https://sangnhuong.top/sang-nhuong/quan-cafe)
 - [Cho thuê mặt bằng](https://sangnhuong.top/cho-thue-mat-bang)
-
-
+- [Sang quán cafe TPHCM](https://sangnhuong.top/sang-nhuong/quan-cafe/thanh-pho-ho-chi-minh)
+- [Cho thuê mặt bằng TPHCM](https://sangnhuong.top/cho-thue-mat-bang/thanh-pho-ho-chi-minh)
