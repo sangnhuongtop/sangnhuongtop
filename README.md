@@ -21,8 +21,10 @@
 | 🏠 Trang chủ | [sangnhuong.top](https://sangnhuong.top) |
 | 📊 Dữ liệu thị trường | [sangnhuong.top/du-lieu-thi-truong](https://sangnhuong.top/du-lieu-thi-truong) |
 | 💰 Bảng giá | [sangnhuong.top/bang-gia](https://sangnhuong.top/bang-gia) |
-| 📞 Gọi ngay | [0915818119](tel:+84915818119) |
+| 📞 Gọi ngay | [0915818119](tel:+84915818119)  |
 
----
+----
 
 <p align="center"><a href="https://sangnhuong.top"><strong>👉 Xem mặt bằng đang sang nhượng & cho thuê tại sangnhuong.top</strong></a></p>
+| Sang nhượng quán cafe | [Sang nhượng quán cafe](https://sangnhuong.top/sang-nhuong/quan-cafe) |
+| Cho thuê mặt bằng | [Cho thuê mặt bằng](https://sangnhuong.top/cho-thue-mat-bang) 
