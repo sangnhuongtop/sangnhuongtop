@@ -36,3 +36,4 @@
 - [Cho thuê mặt bằng TPHCM](https://sangnhuong.top/cho-thue-mat-bang/thanh-pho-ho-chi-minh)
 
 - [Sang nhượng quán ăn](https://sangnhuong.top/sang-nhuong/quan-an)
+- [Sang nhượng spa](https://sangnhuong.top/sang-nhuong/spa)
