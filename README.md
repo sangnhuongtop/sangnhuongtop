@@ -26,5 +26,9 @@
 ----
 
 <p align="center"><a href="https://sangnhuong.top"><strong>👉 Xem mặt bằng đang sang nhượng & cho thuê tại sangnhuong.top</strong></a></p>
-| Sang nhượng quán cafe | [Sang nhượng quán cafe](https://sangnhuong.top/sang-nhuong/quan-cafe) |
-| Cho thuê mặt bằng | [Cho thuê mặt bằng](https://sangnhuong.top/cho-thue-mat-bang) 
+
+
+- [Sang nhượng quán cafe](https://sangnhuong.top/sang-nhuong/quan-cafe)
+- [Cho thuê mặt bằng](https://sangnhuong.top/cho-thue-mat-bang)
+
+
